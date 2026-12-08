@@ -1,0 +1,18 @@
+=========================================
+       YOUR  ADVENTURE ITINERARY   
+=========================================
+Thank you for choosing our travel app!
+We hope you have an amazing journey!
+
+-----------------------------------------
+📍 DESTINATION 1
+   Country: ITALY
+   City:    Rome
+-----------------------------------------
+
+-----------------------------------------
+📍 DESTINATION 2
+   Country: GEORGIA
+   City:    Tbilisi
+-----------------------------------------
+
