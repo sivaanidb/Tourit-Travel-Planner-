@@ -5,7 +5,7 @@ A simple Python app to explore countries and plan trips with AI.
 ## ✨ Features
 
 * **Explore:** Pick from 24 countries and view top spots.
-* **AI Suggestions:**Type your mood to find matching places.
+* **AI Suggestions:** Type your mood to find matching places.
 * **Trip Planner:** Enter days, budget, and food to get a trip plan.
 * **Save:** Saves trips to text files and MySQL.
 
